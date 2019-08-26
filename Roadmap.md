@@ -52,7 +52,7 @@ Things that will be accomplished with the release of version `1.0-beta1`.
 When Valkyrien Warfare first released, it had cannons, permissions, and other factions-esque features. These have since been removed, and the name "Valkyrien Warfare" does not accurately reflect the project's values any longer.
 
 ### Modularization
-In the past, all of the mod's features have been lumped together into one big mod. This makes it very difficult t satisfy everybody. A lot of people are interested Valkyrien Warfare simply because it has potential to be a strictly superior alternative to other airship mods, but have no interest in the complex control systems. Some others come for the original allure of the "warfare" component of the mod, wanting servers. Still others love the new, complicated control system and want to use it.
+In the past, all of the mod's features have been lumped together into one big mod. This makes it very difficult to satisfy everybody. A lot of people are interested Valkyrien Warfare simply because it has potential to be a strictly superior alternative to other airship mods, but have no interest in the complex control systems. Some others come for the original allure of the "warfare" component of the mod, wanting servers. Still others love the new, complicated control system and want to use it.
 
 Since there are so many use cases for flying ships, it is planned to make a "Valkyrien Skies Core" mod which should provide an API that will allow extension mods to add features including but not  limited to...
 
